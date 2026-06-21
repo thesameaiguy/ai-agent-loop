@@ -1,0 +1,17 @@
+[
+  {
+    "id": "math_basic",
+    "task": "What is (47 * 12) + 8? Use a tool to be sure, then give the number.",
+    "expect_contains": "572"
+  },
+  {
+    "id": "knowledge_speed",
+    "task": "Look up the speed of light and report it.",
+    "expect_contains": "299792458"
+  },
+  {
+    "id": "multi_step",
+    "task": "Compute 15 squared, then add 25 to it. Give the final number.",
+    "expect_contains": "250"
+  }
+]
